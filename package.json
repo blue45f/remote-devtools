@@ -96,7 +96,7 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "stripe": "^22.5.0",
-    "typeorm": "^1.1.0",
+    "typeorm": "^1.1.3",
     "ua-parser-js": "^2.0.10",
     "ws": "^8.21.3",
     "zod": "^4.4.3"
