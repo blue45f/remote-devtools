@@ -104,8 +104,8 @@ importers:
         specifier: ^11.0.2
         version: 11.3.4
       googleapis:
-        specifier: ^178.0.0
-        version: 178.1.1
+        specifier: ^191.0.0
+        version: 191.0.0
       helmet:
         specifier: ^8.3.0
         version: 8.3.0
@@ -5493,12 +5493,16 @@ packages:
     resolution: {integrity: sha512-Q6HuSEyoaxi0AgqUrOYb2gc77fDl4QugRoHpreI8VpW/VzPsoKyxjL8tGKLmZpWlvC1uVBXM85tykoQpCGBF5g==}
     engines: {node: '>=22'}
 
+  google-logging-utils@2.3.0:
+    resolution: {integrity: sha512-LddFcBQB6H6RQKWRuhMSxLZ1SjWe/TkzN128IMBJhDRczZeQLLCZ4sqUbrAeXhcLhosVErU/j2Ba+oi3Snw7zA==}
+    engines: {node: '>=22'}
+
   googleapis-common@9.3.1:
     resolution: {integrity: sha512-wtv/e7JYgmtpIPcSez2EFD/Wx49DPsRX2rj15D7hTwc7tDsP82dcwoX/I4+zE38mu6S9PcghizzzADLf+ZMunA==}
     engines: {node: '>=22'}
 
-  googleapis@178.1.1:
-    resolution: {integrity: sha512-oCJCUpC0gjHtAO54rMj6wVRN9hAs6DWJqWmaZy4iaR4uXB5Hl78qylLA5xu5hmHWjb1vX/bRzZ3tbzWG6+Ej1w==}
+  googleapis@191.0.0:
+    resolution: {integrity: sha512-Zf0oyCPWJAk3x0BWamOnlwp5BVNIaE2BNlxq0M4wNgCy0F6YbPj+8cl6xc7EdFsf/SKmO52S9Juo9jNahAuI1Q==}
     engines: {node: '>=22.0.0'}
 
   gopd@1.2.0:
@@ -13031,18 +13035,20 @@ snapshots:
 
   google-logging-utils@2.2.0: {}
 
+  google-logging-utils@2.3.0: {}
+
   googleapis-common@9.3.1:
     dependencies:
       extend: 3.0.2
       gaxios: 8.3.3
       google-auth-library: 11.3.4
-      google-logging-utils: 2.2.0
+      google-logging-utils: 2.3.0
       qs: 6.17.1
       url-template: 2.0.8
     transitivePeerDependencies:
       - supports-color
 
-  googleapis@178.1.1:
+  googleapis@191.0.0:
     dependencies:
       google-auth-library: 11.3.4
       googleapis-common: 9.3.1
