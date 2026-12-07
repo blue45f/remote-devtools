@@ -391,8 +391,8 @@ importers:
         specifier: ^10.5.8
         version: 10.6.0(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))
       '@storybook/addon-themes':
-        specifier: ^10.5.8
-        version: 10.6.0(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))
+        specifier: ^11.0.2
+        version: 11.0.2(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))
       '@storybook/react':
         specifier: ^10.6.9
         version: 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))(typescript@7.0.2)
@@ -445,8 +445,8 @@ importers:
         specifier: ^10.5.8
         version: 10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)
       tailwindcss:
-        specifier: ^4.3.3
-        version: 4.3.3
+        specifier: ^4.3.5
+        version: 4.3.5
       typescript:
         specifier: ~7.0.2
         version: 7.0.2
@@ -2982,10 +2982,10 @@ packages:
     peerDependencies:
       storybook: ^10.6.0
 
-  '@storybook/addon-themes@10.6.0':
-    resolution: {integrity: sha512-PJtRtaCzKCAcouEqkHevMwv0aeQNsYWab4K/qszNGuSyFXxdcPQguKwmbB6Ajd/FxW+Of/mLXjRgpjrGVSgm1g==}
+  '@storybook/addon-themes@11.0.2':
+    resolution: {integrity: sha512-gVlt3gGzIxUXLmY5u5EgV2KJFu7qY/0HRESDbFCInPf9QrT37RjzoYKFwSkJYpxBE1p95PclocYBRixtOtV7sw==}
     peerDependencies:
-      storybook: ^10.6.0
+      storybook: ^11.0.2
 
   '@storybook/builder-vite@10.6.0':
     resolution: {integrity: sha512-7zt8tYB6dnSO8fbjUz91MHexGDpf9HrLlA3FAmlVb+2ZL3eWUs499L3I6BDUymcWu7oW5WCBJlB8ERj8ZLLzig==}
@@ -7137,6 +7137,9 @@ packages:
   tailwindcss@4.3.3:
     resolution: {integrity: sha512-gOhV3P7ufE62QDGg1zVaTgCR+EtPv92k2nIhVcVKcLmxT1sUBsQGhnZj175j+MqRt4zLF7ic+sCYjfhxMxj7YQ==}
 
+  tailwindcss@4.3.5:
+    resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
+
   tapable@2.3.3:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
@@ -10239,7 +10242,7 @@ snapshots:
       axe-core: 4.13.0
       storybook: 10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)
 
-  '@storybook/addon-themes@10.6.0(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))':
+  '@storybook/addon-themes@11.0.2(storybook@10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))':
     dependencies:
       storybook: 10.6.0(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)
       ts-dedent: 2.3.0
@@ -14633,6 +14636,8 @@ snapshots:
   tailwind-merge@3.7.1: {}
 
   tailwindcss@4.3.3: {}
+
+  tailwindcss@4.3.5: {}
 
   tapable@2.3.3: {}
 
