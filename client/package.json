@@ -61,7 +61,7 @@
     "@radix-ui/react-popover": "^1.1.23",
     "@rolldown/plugin-babel": "^0.3.2",
     "@storybook/addon-a11y": "^10.5.8",
-    "@storybook/addon-themes": "^10.5.8",
+    "@storybook/addon-themes": "^11.0.2",
     "@storybook/react": "^10.6.9",
     "@storybook/react-vite": "^10.5.8",
     "@tailwindcss/vite": "^4.3.3",
