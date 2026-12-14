@@ -134,7 +134,7 @@
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "turbo": "^2.10.9",
+    "turbo": "^2.11.14",
     "typescript": "~5.9.2",
     "typescript-eslint": "^8.67.0",
     "unplugin-swc": "^2.0.0",
