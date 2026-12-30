@@ -272,8 +272,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.1
+        version: 6.0.1
       '@hookform/resolvers':
         specifier: ^7.0.9
         version: 7.0.9(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.3)(react@19.3.1))(zod@4.5.4)
@@ -499,8 +499,8 @@ importers:
         specifier: ^3.0.8
         version: 3.0.8
       rrweb:
-        specifier: 2.4.1
-        version: 2.4.1
+        specifier: 2.4.2
+        version: 2.4.2
       specificity:
         specifier: 1.0.0
         version: 1.0.0
@@ -509,8 +509,8 @@ importers:
         version: 2.0.11
     devDependencies:
       '@rrweb/types':
-        specifier: 2.4.1
-        version: 2.4.1
+        specifier: 2.4.2
+        version: 2.4.2
       '@types/crypto-js':
         specifier: ^4.2.2
         version: 4.2.2
@@ -1825,10 +1825,10 @@ packages:
         integrity: sha512-OupL48va4JNofb97w6NYeF9S7W/kHNKM0Er8Dem5nqi4jeOLrVJDoE8tZEpnMJmtkvNbB1EIPPwHcdkF6b1oUA==,
       }
 
-  '@fontsource-variable/jetbrains-mono@5.3.0':
+  '@fontsource-variable/jetbrains-mono@6.0.1':
     resolution:
       {
-        integrity: sha512-F32xpS2NsGYoQi2ADSkKTgpJj7ozajsGgDJ8woTnqjmIB+dxDIqImjl4pXZVEExu8UFZ2ndhmX18EBS/hdz3Lw==,
+        integrity: sha512-pEUszzkFWBr/FrxImOcZTdfCiTFD1iZZzgQUfz78UpTJdCBpvJvixxseHjzBzlwPRW31JtKlJ8xT7jCurnUqOg==,
       }
 
   '@heejun/eslint-config@5.0.0':
@@ -4598,12 +4598,6 @@ packages:
     resolution:
       {
         integrity: sha512-b9BNYEBcQF9dGQ5JJOoqBEFM7HlLmOdKgCfS2qkQj3gevF1wyuJIGPDGpaAYpl0H24fFOHGw6IdbYH6qrZNk1w==,
-      }
-
-  '@rrweb/types@2.4.1':
-    resolution:
-      {
-        integrity: sha512-RRjPtRY0dd7Bmk9aXisFGSG31KePRDNnD0/jA5M4es107CK4z50OXunZ1Ujp9i+objWJTsUtm6si0J4/H98EwQ==,
       }
 
   '@rrweb/types@2.4.2':
@@ -11121,10 +11115,10 @@ packages:
         integrity: sha512-LUvR1mbcTTaNkn5OiR0r2neuH86quaQsmucT07N4Yd7YFdxPtr9qMQ2e//1FkbWKa1L3JGmPIQtgv83VPJe3mQ==,
       }
 
-  rrweb@2.4.1:
+  rrweb@2.4.2:
     resolution:
       {
-        integrity: sha512-Ih8DJpziH44mJ+BmVa9WWq3xeHcoxb228WZTYA7tDLMZcsswJCY1fbDx44mgVarDLJermdZZhOCU3UQVRloN2Q==,
+        integrity: sha512-8OFDLRiYTdjFOMBI1xSYd466l6Uj99xO+GLgpCBigSobDo1U+SfBwM9BmtAMIDyFahWA1k/8x46Ly+BjSeCA5w==,
       }
 
   run-series@1.1.9:
@@ -13757,7 +13751,7 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.0': {}
 
-  '@fontsource-variable/jetbrains-mono@5.3.0': {}
+  '@fontsource-variable/jetbrains-mono@6.0.1': {}
 
   '@heejun/eslint-config@5.0.0(@typescript-eslint/parser@8.69.0(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3))(eslint-import-resolver-node@0.3.9)(eslint-import-resolver-typescript@4.4.5(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.69.0(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3)':
     dependencies:
@@ -15418,8 +15412,6 @@ snapshots:
       rrweb: 2.2.2
 
   '@rrweb/types@2.2.2': {}
-
-  '@rrweb/types@2.4.1': {}
 
   '@rrweb/types@2.4.2': {}
 
@@ -19425,9 +19417,9 @@ snapshots:
       rrdom: 2.2.2
       rrweb-snapshot: 2.2.2
 
-  rrweb@2.4.1:
+  rrweb@2.4.2:
     dependencies:
-      '@rrweb/types': 2.4.1
+      '@rrweb/types': 2.4.2
       '@rrweb/utils': 2.4.2
       '@types/css-font-loading-module': 0.0.7
       '@xstate/fsm': 1.6.5
