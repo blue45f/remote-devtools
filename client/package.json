@@ -41,7 +41,7 @@
     "i18next-browser-languagedetector": "^8.3.1",
     "ky": "^2.2.0",
     "lucide-react": "^1.29.0",
-    "motion": "^13.2.0",
+    "motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.93.0",
