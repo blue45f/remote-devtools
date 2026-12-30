@@ -499,8 +499,8 @@ importers:
         specifier: ^3.0.8
         version: 3.0.8
       rrweb:
-        specifier: 2.4.1
-        version: 2.4.1
+        specifier: 2.4.2
+        version: 2.4.2
       specificity:
         specifier: 1.0.0
         version: 1.0.0
@@ -509,8 +509,8 @@ importers:
         version: 2.0.11
     devDependencies:
       '@rrweb/types':
-        specifier: 2.4.1
-        version: 2.4.1
+        specifier: 2.4.2
+        version: 2.4.2
       '@types/crypto-js':
         specifier: ^4.2.2
         version: 4.2.2
@@ -4598,12 +4598,6 @@ packages:
     resolution:
       {
         integrity: sha512-b9BNYEBcQF9dGQ5JJOoqBEFM7HlLmOdKgCfS2qkQj3gevF1wyuJIGPDGpaAYpl0H24fFOHGw6IdbYH6qrZNk1w==,
-      }
-
-  '@rrweb/types@2.4.1':
-    resolution:
-      {
-        integrity: sha512-RRjPtRY0dd7Bmk9aXisFGSG31KePRDNnD0/jA5M4es107CK4z50OXunZ1Ujp9i+objWJTsUtm6si0J4/H98EwQ==,
       }
 
   '@rrweb/types@2.4.2':
@@ -11121,10 +11115,10 @@ packages:
         integrity: sha512-LUvR1mbcTTaNkn5OiR0r2neuH86quaQsmucT07N4Yd7YFdxPtr9qMQ2e//1FkbWKa1L3JGmPIQtgv83VPJe3mQ==,
       }
 
-  rrweb@2.4.1:
+  rrweb@2.4.2:
     resolution:
       {
-        integrity: sha512-Ih8DJpziH44mJ+BmVa9WWq3xeHcoxb228WZTYA7tDLMZcsswJCY1fbDx44mgVarDLJermdZZhOCU3UQVRloN2Q==,
+        integrity: sha512-8OFDLRiYTdjFOMBI1xSYd466l6Uj99xO+GLgpCBigSobDo1U+SfBwM9BmtAMIDyFahWA1k/8x46Ly+BjSeCA5w==,
       }
 
   run-series@1.1.9:
@@ -15419,8 +15413,6 @@ snapshots:
 
   '@rrweb/types@2.2.2': {}
 
-  '@rrweb/types@2.4.1': {}
-
   '@rrweb/types@2.4.2': {}
 
   '@rrweb/utils@2.2.2': {}
@@ -19425,9 +19417,9 @@ snapshots:
       rrdom: 2.2.2
       rrweb-snapshot: 2.2.2
 
-  rrweb@2.4.1:
+  rrweb@2.4.2:
     dependencies:
-      '@rrweb/types': 2.4.1
+      '@rrweb/types': 2.4.2
       '@rrweb/utils': 2.4.2
       '@types/css-font-loading-module': 0.0.7
       '@xstate/fsm': 1.6.5
