@@ -109,14 +109,28 @@ describe('RemoteDebugger', () => {
   });
 
   it('does not open WebSockets in forced demo mode', async () => {
-    vi.stubEnv('VITE_FORCE_DEMO', 'true');
+    vi.useFakeTimers();
+    try {
+      vi.stubEnv('VITE_FORCE_DEMO', 'true');
 
-    const { RemoteDebugger } = await import('./remoteDebugger');
-    const remoteDebugger = new RemoteDebugger();
+      const { RemoteDebugger } = await import('./remoteDebugger');
+      const remoteDebugger = new RemoteDebugger();
 
-    remoteDebugger.initSocket();
+      remoteDebugger.initSocket();
 
-    expect(fakeSockets).toHaveLength(0);
+      expect(fakeSockets).toHaveLength(0);
+      expect(remoteDebugger.Connected).toBe(false);
+
+      // Complete the mock socket's delayed open while the test DOM is alive.
+      // Otherwise its callback may run after jsdom teardown in an SDK CI shard.
+      await vi.advanceTimersByTimeAsync(50);
+
+      expect(remoteDebugger.Connected).toBe(true);
+      expect(fakeSockets).toHaveLength(0);
+      expect(vi.getTimerCount()).toBe(0);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it('ignores malformed WebSocket messages instead of throwing', async () => {
